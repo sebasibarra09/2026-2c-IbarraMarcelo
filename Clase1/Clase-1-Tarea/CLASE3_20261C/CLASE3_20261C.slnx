@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CLASE3_20261C/CLASE3_20261C.csproj" />
+  <Project Path="Entidad/Entidad.csproj" Id="eb8bd569-2099-4877-9da2-7d811f039fed" />
+  <Project Path="Servicio/Servicio.csproj" Id="08895089-536b-4b44-ae12-84861bb125d8" />
+</Solution>

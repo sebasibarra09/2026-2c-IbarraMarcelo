@@ -1,0 +1,34 @@
+﻿@model List<Entidad.Herramienta>
+
+@{
+    ViewData["Title" ] = "Herramientas";
+}
+
+<h1>Bienvenido a Ferreteria: "Los amigos"</h1>
+
+
+<a class="btn btn-primary" asp-action="Crear">Crear nueva herramienta</a>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Preecio</th>
+                 <th>Imagen</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var herramienta in Model)
+        {
+            <tr>
+                <td>@herramienta.Descripcion</td>
+                <td>@herramienta.Precio.ToString("C")</td>
+                <td><img src="@herramienta.Imagen" alt="@herramienta.Descripcion" width="100"/></td>
+                <td>
+                    <a class="btn btn-danger" asp-action="Eliminar" asp-route-id="@herramienta.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+
+        </tbody>
+    </table>
